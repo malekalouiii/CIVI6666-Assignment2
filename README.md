@@ -15,7 +15,7 @@ pip3 install pandas numpy scipy matplotlib xarray netCDF4 requests
 
 All scripts are run from the repository folder; outputs go to `output_a2/`.
 
-**Input from Assignment 1.** `output/all_daily_1961-1990.csv` (daily Tmax, Tmin, Tmean for the ECCC station, NCEP–NCAR R1 and historical CanESM5, 1961–1990) is included in this repository, so Steps 2–4 run without the Assignment 1 code. It was produced by the Assignment 1 scripts (repository: [Assignment 1 link]).
+**Input from Assignment 1.** `output/all_daily_1961-1990.csv` (daily Tmax, Tmin, Tmean for the ECCC station, NCEP–NCAR R1 and historical CanESM5, 1961–1990) is included in this repository, so Steps 2–4 run without the Assignment 1 code. It was produced by the Assignment 1 scripts (repository: (https://github.com/malekalouiii/CIVI6666-A1-Yellowknife)).
 
 | Step | Script | What it does | Main output |
 |---|---|---|---|
