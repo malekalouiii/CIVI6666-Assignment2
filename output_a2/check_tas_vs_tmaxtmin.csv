@@ -1,0 +1,2 @@
+n_days,mean_diff_tas_minus_tmaxtmin,sd_diff,max_abs_diff,corr
+10950,-0.0,1e-05,1.5e-05,1.0

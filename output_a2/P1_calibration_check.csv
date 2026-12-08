@@ -1,0 +1,13 @@
+reference,method,max_abs_monthly_mean_diff,max_abs_monthly_sd_diff
+Station,SH,0.0,0.998
+Station,BC,0.0,0.0
+Station,DEL,0.0,0.0
+Station,CF,0.0,0.0
+Station,QM,0.003,0.009
+Station,RAW (uncorrected),1.736,0.998
+NCEP,SH,0.0,1.006
+NCEP,BC,0.0,0.0
+NCEP,DEL,0.0,0.0
+NCEP,CF,0.0,0.0
+NCEP,QM,0.004,0.01
+NCEP,RAW (uncorrected),2.952,1.006

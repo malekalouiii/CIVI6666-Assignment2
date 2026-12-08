@@ -1,0 +1,13 @@
+,,mean_adjustment_degC,mean_adjustment_degC,mean_adjustment_degC,mean_adjustment_degC,sd_ratio_corrected_over_raw,sd_ratio_corrected_over_raw,sd_ratio_corrected_over_raw,sd_ratio_corrected_over_raw
+season,,JFM,AMJ,JAS,OND,JFM,AMJ,JAS,OND
+reference,method,,,,,,,,
+NCEP,BC,1.93,1.15,1.9,-1.22,1.0,1.04,1.22,1.02
+NCEP,CF,1.5,0.83,0.71,-1.02,1.0,1.04,1.22,1.02
+NCEP,DEL,1.87,0.96,0.72,-1.46,1.25,1.17,1.25,1.44
+NCEP,QM,1.87,0.96,0.72,-1.46,1.0,1.04,1.22,1.04
+NCEP,SH,1.87,0.96,0.72,-1.46,1.0,1.0,1.0,1.0
+Station,BC,-1.02,0.84,0.28,-0.86,1.01,1.07,0.99,0.99
+Station,CF,-0.9,0.48,0.29,-0.53,1.01,1.07,0.99,0.99
+Station,DEL,-1.12,0.52,0.3,-0.72,1.26,1.21,1.01,1.38
+Station,QM,-1.12,0.52,0.3,-0.72,1.01,1.08,0.99,0.99
+Station,SH,-1.12,0.52,0.3,-0.72,1.0,1.0,1.0,1.0
