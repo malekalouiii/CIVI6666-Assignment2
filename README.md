@@ -19,7 +19,7 @@ All scripts are run from the repository folder; outputs go to `output_a2/`.
 
 | Step | Script | What it does | Main output |
 |---|---|---|---|
-| 1 | `a2_step1b_download_tas_aws.py` | Downloads CanESM5 daily tas (historical 1961–1990; SSP1-2.6, SSP2-4.5, SSP3-7.0, SSP5-8.5 2061–2090) for the Yellowknife cell from the NEX-GDDP-CMIP6 AWS mirror; K → °C | `output_a2/canesm5_tas_daily.csv` |
+| 1 | `a2_step1b_download_tas_aws.py` | Downloads CanESM5 daily tas for SSP1-2.6, SSP2-4.5, SSP3-7.0 and SSP5-8.5 (2061–2090) for the Yellowknife cell from the NEX-GDDP-CMIP6 AWS mirror; K → °C. Historical tas (1961–1990) is also downloaded, but used only to check that it equals the Assignment 1 Tmean (calibration uses the Assignment 1 series). | `output_a2/canesm5_tas_daily.csv` |
 | 2 | `a2_step2_bias_correction_p1_p2.py` | Five monthly bias-correction methods (SH, BC, DEL, CF, QM) × two references (station, NCEP); 40 future series; P2 metrics | `output_a2/bc_series.csv`, P1 and P2 tables, Figure 1 |
 | 3 | `a2_step3_p3_p4.py` | P3 monthly/seasonal/annual means and warming; P4 Sen's slope and Mann–Kendall | P3 and P4 tables, Figures 2–3 |
 | 4 | `a2_step4_p5_p6.py` | P5 warming thresholds and public graphic; P6 annual maxima, GEV fits, return levels, design temperature | P5 and P6 tables, Figures 4–6 |
