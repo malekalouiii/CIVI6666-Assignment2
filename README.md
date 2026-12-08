@@ -1,4 +1,4 @@
-# ENGR 6666 – Assignment 2: Bias-correcting, evaluating and applying future temperature projections
+# CIVI 6666 – Assignment 2: Bias-correcting, evaluating and applying future temperature projections
 
 Location: Yellowknife, NT (ECCC station 2204100, Yellowknife A). Baseline 1961–1990, future 2061–2090.
 Variable: daily mean air temperature (°C).
